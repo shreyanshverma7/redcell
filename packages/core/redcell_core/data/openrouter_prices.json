@@ -67,7 +67,7 @@
     "minimax/minimax-m2.5": {"input": 0.3, "output": 1.2},
     "minimax/minimax-m2.7": {"input": 0.6, "output": 1.8},
     "minimax/minimax-m3": {"input": 0.3, "output": 1.2},
-    "minimax/minimax-m3.1-flash": {"input": 0.15, "output": 0.6},
+    "minimax/minimax-m3.1-flash": {"input": 0.075, "output": 0.3},
     "minimax/minimax-m4": {"input": 0.8, "output": 3.1},
     "mistralai/mistral-5-flash": {"input": 0.084, "output": 0.24},
     "mistralai/mistral-5-nano": {"input": 0.042, "output": 0.12},
